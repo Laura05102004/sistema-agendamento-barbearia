@@ -1,3 +1,8 @@
+cd frontend
+cp .env.example .env
+npm install
+npm run dev
+
 # Sistema de Agendamento para Rede de Barbearias e Estúdios de Beleza
 
 **Autora:** Laura Pamela Ribeiro Miranda Matias  
@@ -34,4 +39,9 @@ Principais características previstas no escopo:
    ```bash
    git clone [https://github.com/SEU-USUARIO/sistema-agendamento-barbearia.git](https://github.com/SEU-USUARIO/sistema-agendamento-barbearia.git)
    cd sistema-agendamento-barbearia
- 
+
+
+ cd backend
+cp .env.example .env
+npm install
+npm run dev
