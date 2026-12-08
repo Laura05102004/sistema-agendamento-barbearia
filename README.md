@@ -1,6 +1,6 @@
 # Sistema de Agendamento para Rede de Barbearias e Estúdios de Beleza
 
-**Autora:** Laura Pamela Ribeiro Miranda Matias  
+**Nome:** Laura Pamela Ribeiro Miranda Matias  
 **Matrícula:** 2024006863  
 **Disciplina:** ECOT11A — Laboratório de Engenharia de Software I (UNIFEI)
 
